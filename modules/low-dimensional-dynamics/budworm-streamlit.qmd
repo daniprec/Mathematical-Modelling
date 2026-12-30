@@ -4,6 +4,11 @@ subtitle: "Module 1: Low-Dimensional Dynamics · Session 3 (laboratory)"
 format: html
 ---
 
+::: {.callout-tip}
+## Lab code
+The code templates for this laboratory are in the folder [`session03/`](https://github.com/daniprec/BAM-Applied-Math-Lab/tree/main/session03) of the [laboratory repository](https://github.com/daniprec/BAM-Applied-Math-Lab). Each step has a checker, and a dashboard runs on your code. Setup instructions: [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md). The pages of this site are the reference notes.
+:::
+
 ::: {.callout-note}
 ## Reading
 - **Compulsory:** the [Streamlit documentation](https://docs.streamlit.io), "Get started" and the pages on widgets and session state.
@@ -28,7 +33,7 @@ The app starts at $x_0 = k/10$ and lets you change $r$ and $k$ between presses o
 
 ### Setup
 
-Streamlit runs on your own machine, not in Google Colab. Follow the instructions in the [README](https://github.com/daniprec/BAM-Applied-Math-Lab#readme) of the course repository to set up your environment.
+Streamlit runs on your own machine, not in Google Colab. Follow [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md) in the laboratory repository to set up your environment.
 
 Create a script `spruce_budworm_app.py`. Either import your functions from a module (for example `spruce_budworm_model.py`) or paste them into the script. A separate module is better practice: the same functions can then be tested, imported in a notebook, and reused in the app. Run the app with
 
@@ -129,7 +134,7 @@ The app makes two ideas of session 2 tangible. The number and position of the eq
 - Let $k$ drift slowly in time and plot $x$ against $k$ to see the hysteresis loop of [Hysteresis](hysteresis.qmd).
 :::
 
-A complete reference app is in the [streamlit folder](https://github.com/daniprec/BAM-Applied-Math-Lab/tree/main/streamlit) of the repository.
+A complete reference app is in the [streamlit folder](https://github.com/daniprec/Mathematical-Modelling/tree/main/streamlit) of the repository.
 
 ## Next
 

@@ -1,8 +1,10 @@
-# BAM: APPLIED MATH LAB
+# Mathematical Modelling: course materials
 
-Welcome to the Applied Math Lab! This repository contains the materials for the Applied Math Lab, a course offered by the [BAM](https://www.ie.edu/university/studies/academic-programs/bachelor-applied-mathematics/) program at IE University. The course is designed to introduce students to computational methods for solving problems in applied mathematics, with a focus on modeling and simulation. The course covers a range of topics, including ordinary differential equations, partial differential equations, agent-based modeling, network theory, and cellular automata.
+Welcome! This repository contains the course materials (website, slides, reference code and apps) for Mathematical Modelling, a course offered by the [BAM](https://www.ie.edu/university/studies/academic-programs/bachelor-applied-mathematics/) program at IE University. The course is designed to introduce students to computational methods for solving problems in applied mathematics, with a focus on modeling and simulation. The course covers a range of topics, including ordinary differential equations, partial differential equations, agent-based modeling, network theory, and cellular automata.
 
-You can see the [online version of the course materials here](https://daniprec.github.io/BAM-Applied-Math-Lab/).
+**Students:** the code templates for the laboratories, and the setup guide for your own computer, are in a separate repository: [BAM-Applied-Math-Lab](https://github.com/daniprec/BAM-Applied-Math-Lab). Start with its `SETUP.md`.
+
+You can see the [online version of the course materials here](https://daniprec.github.io/Mathematical-Modelling/).
 
 You can explore the hosted Streamlit app here: [bam-applied-math-lab.streamlit.app](https://bam-applied-math-lab.streamlit.app/).
 
@@ -50,7 +52,7 @@ To get started with this repository, follow these steps:
 **Clone or Download**: Clone the repository using the command below, or download it as a ZIP file and extract it.
 
 ```bash
-git clone https://github.com/daniprec/BAM-Applied-Math-Lab.git
+git clone https://github.com/daniprec/Mathematical-Modelling.git
 ```
 
 **Create a Conda Environment**: It is recommended to create a new conda environment with the latest version of Python (as of now, Python 3.13).

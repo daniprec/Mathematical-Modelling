@@ -4,6 +4,11 @@ subtitle: "Module 1: Low-Dimensional Dynamics · Session 3 (laboratory)"
 format: html
 ---
 
+::: {.callout-tip}
+## Lab code
+The code templates for this laboratory are in the folder [`session03/`](https://github.com/daniprec/BAM-Applied-Math-Lab/tree/main/session03) of the [laboratory repository](https://github.com/daniprec/BAM-Applied-Math-Lab). Each step has a checker, and a dashboard runs on your code. Setup instructions: [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md). The pages of this site are the reference notes.
+:::
+
 ::: {.callout-note}
 ## Reading
 - **Compulsory:** @strogatz2024nonlinear, Section 3.7, and your notes from [Fixed Points and Stability](fixed-points-stability.qmd).
@@ -126,7 +131,7 @@ plt.close()
 ::: {.callout-tip collapse="true"}
 ## Solution
 
-This follows `plot_spruce_budworm_rate` in [amlab/odes_1d/spruce_budworm.py](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/amlab/odes_1d/spruce_budworm.py).
+This follows `plot_spruce_budworm_rate` in [amlab/odes_1d/spruce_budworm.py](https://github.com/daniprec/Mathematical-Modelling/blob/main/amlab/odes_1d/spruce_budworm.py).
 
 ```python
 def plot_spruce_budworm_rate(x_t: float, r: float = 0.5, k: float = 10):

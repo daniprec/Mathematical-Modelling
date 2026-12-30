@@ -272,7 +272,7 @@ class Intro(Lecture):
             hd = txt(f"**{head}**", 15, at=(0.2, fy))
             sb = txt(sub_, 12, at=(0.2, fy + 0.055), color=C_SLATE)
             lines.append(VGroup(sq, hd, sb))
-        url = txt("**daniprec.github.io/BAM-Applied-Math-Lab**", 14, at=(0.143, 0.76), color=C_OCEAN)
+        url = txt("**daniprec.github.io/Mathematical-Modelling**", 14, at=(0.143, 0.76), color=C_OCEAN)
         url_l = txt("All notes, exercises and these slides", 11, at=(0.143, 0.81), color=C_SLATE)
         self.new_page("Before **session 3**", *lines, url, url_l, say="""
             Before session three, please have three things ready. A laptop with Python and the course packages

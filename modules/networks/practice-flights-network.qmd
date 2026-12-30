@@ -54,7 +54,7 @@ Use the local GraphML file if you cloned this repository:
 
 If you are working from the rendered website and do not have the `data/` folder, download the exact same file from this repository:
 
-`https://raw.githubusercontent.com/daniprec/BAM-Applied-Math-Lab/main/data/openflights/openflights_usa.graphml.gz`
+`https://raw.githubusercontent.com/daniprec/Mathematical-Modelling/main/data/openflights/openflights_usa.graphml.gz`
 
 ```python
 import networkx as nx
@@ -63,7 +63,7 @@ import urllib.request
 
 path = Path("data/openflights/openflights_usa.graphml.gz")
 if not path.exists():
-    url = "https://raw.githubusercontent.com/daniprec/BAM-Applied-Math-Lab/main/data/openflights/openflights_usa.graphml.gz"
+    url = "https://raw.githubusercontent.com/daniprec/Mathematical-Modelling/main/data/openflights/openflights_usa.graphml.gz"
     path.parent.mkdir(parents=True, exist_ok=True)
     urllib.request.urlretrieve(url, path)
 

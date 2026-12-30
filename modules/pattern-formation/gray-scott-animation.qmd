@@ -60,5 +60,5 @@ for dt in (1.0, 2.0, 3.0):
 
 
 ::: {.callout-tip}
-Reference code is available in [amlab/pdes_2d/gray_scott.py](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/amlab/pdes_2d/gray_scott.py).
+Reference code is available in [amlab/pdes_2d/gray_scott.py](https://github.com/daniprec/Mathematical-Modelling/blob/main/amlab/pdes_2d/gray_scott.py).
 :::

@@ -28,8 +28,8 @@ bibliography: tex/references.bib
 website:
   title: "Mathematical Modeling"
   description: "Mathematical modeling with theory, interactive figures and Python labs. Bachelor in Applied Mathematics, IE University."
-  site-url: https://daniprec.github.io/BAM-Applied-Math-Lab
-  repo-url: https://github.com/daniprec/BAM-Applied-Math-Lab
+  site-url: https://daniprec.github.io/Mathematical-Modelling
+  repo-url: https://github.com/daniprec/Mathematical-Modelling
   repo-actions: [edit, issue]
 
   page-navigation: true
@@ -194,7 +194,7 @@ website:
     left: "Mathematical Modeling · David Gómez-Ullate and Daniel Precioso · IE University"
     right:
       - icon: github
-        href: https://github.com/daniprec/BAM-Applied-Math-Lab
+        href: https://github.com/daniprec/Mathematical-Modelling
         aria-label: GitHub
 
 format:

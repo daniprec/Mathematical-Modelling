@@ -34,10 +34,10 @@ setup(
     },
     python_requires=">=3.11",
     include_package_data=True,
-    url="https://github.com/daniprec/BAM-Applied-Math-Lab",
+    url="https://github.com/daniprec/Mathematical-Modelling",
     project_urls={
-        "Source": "https://github.com/daniprec/BAM-Applied-Math-Lab",
-        "Course Site": "https://daniprec.github.io/BAM-Applied-Math-Lab/",
+        "Source": "https://github.com/daniprec/Mathematical-Modelling",
+        "Course Site": "https://daniprec.github.io/Mathematical-Modelling/",
     },
     classifiers=[
         "Programming Language :: Python :: 3",

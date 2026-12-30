@@ -26,7 +26,7 @@ st.markdown(
     "📚 [IE University - BAM](https://landings.ie.edu/bachland-uni-bachelor-in-applied-mathematics-cro)"
 )
 st.markdown(
-    "👨‍💻 [GitHub (source code)](https://github.com/daniprec/BAM-Applied-Math-Lab)"
+    "👨‍💻 [GitHub (source code)](https://github.com/daniprec/Mathematical-Modelling)"
 )
 st.markdown(
     "Strogatz, S. H. (2018). Nonlinear Dynamics and Chaos: With Applications to Physics, Biology, Chemistry, and Engineering. CRC Press."

@@ -76,7 +76,7 @@ You may use generative AI tools to learn more about the course contents and to h
 
 ## What you need
 
-- **A laptop with a working Python environment**, brought to every laboratory. Install the packages in `requirements.txt` from the [course repository](https://github.com/daniprec/BAM-Applied-Math-Lab) before session 3, and check that you can make a plot. Session 3 assumes the environment already works. See [Reproducible Code](reproducibility.qmd).
+- **A laptop with a working Python environment**, brought to every laboratory. We install the environment together in the first 20 minutes of session 3. The step-by-step guide is [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md) in the [laboratory repository](https://github.com/daniprec/BAM-Applied-Math-Lab), where you will also find the code templates for every lab. If you want a head start, follow it at home. See also [Reproducible Code](reproducibility.qmd).
 - **The compulsory textbook**, @strogatz2024nonlinear. It is available digitally through the IE Library. Each session page lists its readings in a callout at the top. Further readings, mostly original research articles, are given for each model.
 - **Recommended books:** @ellner2006dynamic, @britton2003essential, @murray2002mathematical and @menczer2020firstcourse.
 

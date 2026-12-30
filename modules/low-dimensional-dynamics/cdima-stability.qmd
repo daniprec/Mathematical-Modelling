@@ -172,7 +172,7 @@ The linear analysis says nothing about the size of the limit cycle, nor whether 
 
 - @strogatz2024nonlinear, Section 8.3, for the theory of the CDIMA model and its phase plane.
 - SciPy documentation for [`solve_ivp`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html).
-- Reference implementation: [amlab/odes_2d](https://github.com/daniprec/BAM-Applied-Math-Lab/tree/main/amlab/odes_2d).
+- Reference implementation: [amlab/odes_2d](https://github.com/daniprec/Mathematical-Modelling/tree/main/amlab/odes_2d).
 
 ## Next
 
