@@ -4,6 +4,12 @@ on:
   push:
     branches:
       - main
+    # Instructor plans and slide sources are not part of the website (the slide PDFs are).
+    paths-ignore:
+      - "planning/**"
+      - "slides/decks/**"
+      - "slides/course/**"
+      - "slides/ieslides/**"
   pull_request:
   workflow_dispatch:
 
@@ -67,6 +73,17 @@ jobs:
           python -m pip install -r requirements.txt
           python -m pip install jupyter ipykernel pyyaml
           echo "QUARTO_PYTHON=$(command -v python)" >> "$GITHUB_ENV"
+
+      # Quarto's freeze store keeps the executed results of every page. With `freeze: auto`,
+      # only pages whose source changed since the cached run execute their code again.
+      # The key includes the shared code and the requirements: if those change, every page runs.
+      - name: Restore the freeze store
+        uses: actions/cache@v4
+        with:
+          path: _freeze
+          key: freeze-${{ hashFiles('amlab/**/*.py', 'requirements.txt') }}-${{ github.sha }}
+          restore-keys: |
+            freeze-${{ hashFiles('amlab/**/*.py', 'requirements.txt') }}-
 
       - name: Render Quarto website
         run: quarto render
