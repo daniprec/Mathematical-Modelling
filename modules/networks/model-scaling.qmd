@@ -84,10 +84,10 @@ print("done:", list(generators))
 
 ## Path length
 
-@fig-scaling-L shows the results. In the left panel the models with short paths are compared with the Erdős-Rényi formula; the right panel shows the Watts-Strogatz family from the lattice ($p = 0$) to the random graph ($p = 1$).
+@fig-scaling-l shows the results. In the left panel the models with short paths are compared with the Erdős-Rényi formula; the right panel shows the Watts-Strogatz family from the lattice ($p = 0$) to the random graph ($p = 1$).
 
 ```{python}
-#| label: fig-scaling-L
+#| label: fig-scaling-l
 #| fig-cap: "Average path length L against the number of nodes N (logarithmic axis), mean degree 6, averages over 3 graphs. Left: Erdős-Rényi (ER), Watts-Strogatz with p = 1 (WS), Barabási-Albert (BA) and the clustered Barabási-Albert variant (HK), with the formula ln N / ln 6 (dashed). Right: Watts-Strogatz for p = 0, 0.01, 0.1 and 1 with the lattice formula N/(2k) (dashed)."
 fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.8))
 for name in ["ER", "WS p=1", "BA", "HK"]:
@@ -123,10 +123,10 @@ Four observations:
 
 ## Clustering
 
-@fig-scaling-C shows $C$ against $N$ on logarithmic axes. A power law $C \propto N^{-\delta}$ is a straight line of slope $-\delta$.
+@fig-scaling-c shows $C$ against $N$ on logarithmic axes. A power law $C \propto N^{-\delta}$ is a straight line of slope $-\delta$.
 
 ```{python}
-#| label: fig-scaling-C
+#| label: fig-scaling-c
 #| fig-cap: "Average clustering coefficient C against N on logarithmic axes, mean degree 6. Erdős-Rényi follows <k>/N (dashed, slope -1). Watts-Strogatz with p = 0.1 and the clustered Barabási-Albert variant (HK) stay at a finite value. The plain Barabási-Albert graph decreases, but more slowly than Erdős-Rényi."
 fig, ax = plt.subplots(figsize=(6, 4))
 for name in ["ER", "WS p=0.1", "BA", "HK"]:
@@ -150,7 +150,7 @@ The Erdős-Rényi clustering follows $\langle k \rangle / N$ and goes to zero li
 ::: {.callout-note}
 ## Exercise
 
-Use the formula $L \approx \ln N / \ln\langle k \rangle$ to estimate how many nodes an Erdős-Rényi graph with $\langle k \rangle = 6$ needs to have $L = 6$, and compare it with the size you would expect from the measured offset of about 0.2. Then predict from @fig-scaling-L the value of $L$ for a Barabási-Albert graph with $m = 3$ and $N = 10^6$, and say how reliable that extrapolation is.
+Use the formula $L \approx \ln N / \ln\langle k \rangle$ to estimate how many nodes an Erdős-Rényi graph with $\langle k \rangle = 6$ needs to have $L = 6$, and compare it with the size you would expect from the measured offset of about 0.2. Then predict from @fig-scaling-l the value of $L$ for a Barabási-Albert graph with $m = 3$ and $N = 10^6$, and say how reliable that extrapolation is.
 :::
 
 ::: {.callout-tip collapse="true"}
