@@ -6,7 +6,7 @@ format: html
 
 ::: {.callout-tip}
 ## Lab code
-The code templates for this laboratory are in the folder [`session03/`](https://github.com/daniprec/BAM-Applied-Math-Lab/tree/main/session03) of the [laboratory repository](https://github.com/daniprec/BAM-Applied-Math-Lab). Each step has a checker, and a dashboard runs on your code. Setup instructions: [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md). The pages of this site are the reference notes.
+The code template for this laboratory is the file [`labs/lab03.py`](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/labs/lab03.py) of the [laboratory repository](https://github.com/daniprec/BAM-Applied-Math-Lab). A dashboard runs on your code, and the tests check the corner cases. Setup instructions: [SETUP.md](https://github.com/daniprec/BAM-Applied-Math-Lab/blob/main/SETUP.md). The pages of this site are the reference notes.
 :::
 
 ::: {.callout-note}
